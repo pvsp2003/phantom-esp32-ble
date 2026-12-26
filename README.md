@@ -130,3 +130,7 @@ interval/TX via telemetry, rename, stop/start, persistence across reset, factory
 Non-connectable, scannable advertising at ≥100 ms intervals (the BLE spec minimum for this PDU
 type); a single identity; the SIG test company ID instead of any real vendor's. The scanner shows
 PHANTOM nodes only and ignores every other device. No spoofing, flooding or tracking features.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
